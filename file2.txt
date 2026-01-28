@@ -1,1 +1,2 @@
 hello this is file 2 and i have created this file for learning purpose
+I am adding this note to see how git and github works.
